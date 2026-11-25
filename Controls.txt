@@ -1,8 +1,6 @@
 Pripro Pong Game - Controls
 ===========================
 
-Move player paddle: Up arrow / Down arrow (or W / S keys)
-Pause / resume game: P or Esc
-
-The AI controls the opponent paddle automatically.
-AI difficulty increases with each level.
+Move your paddle: Up and Down arrow keys (or W and S)
+Pause / unpause: P or Esc
+Start game: Spacebar
