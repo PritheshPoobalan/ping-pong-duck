@@ -57,6 +57,11 @@ fonts and connections to trusted origins. It also runs client-side checks that
 detect whether the page is framed or whether developer tools are open, and updates
 a security badge accordingly.
 
+## Additional documentation
+
+- docs/GAMEPLAY.md — how to play and the current scaffold state
+- docs/PROJECT-STRUCTURE.md — repository layout and tracked file inventory
+
 ## License
 
 MIT License. See LICENSE.
