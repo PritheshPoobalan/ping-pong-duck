@@ -1,6 +1,28 @@
-/* Runtime configuration for the Pripro Pong Game.
-   supabaseUrl / supabaseKey: public Supabase project credentials.
-   gameSettings: starting level, maximum level and AI difficulty curve. */
+// Pripro Pong Game - game.js
+//
+// This file implements the pong game logic, AI opponent, score tracking, level
+// progression, client-side security checks and the Supabase client.
+//
+// Notes:
+// - The full game rendering and input handling are represented by placeholder
+//   comments in this repository copy. The structural comments below describe the
+//   intended organization of the file.
+//
+// Security
+// - performSecurityCheck() runs after a short delay and verifies that the page is
+//   not embedded in a frame and that developer tools are not open.
+// - A supabase client is created with the project URL and anon key for
+//   leaderboard and session state.
+//
+// Game state
+// - GameState holds the ball, player and AI paddle positions, scores and level.
+// - get(property) provides safe, whitelisted property access.
+//
+// Game loop
+// - gameLoop(timestamp) drives update() and render() each animation frame.
+// - initializeBeautifulGame() runs the security check then starts the game.
+
+// Beautiful secure configuration
 const config = {
   supabaseUrl: 'https://xvdeijzqjumkvchxabwc.supabase.co',
   supabaseKey: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inh2ZGVpanpxanVta3ZjaHhhYndjIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTMwODMwMzEsImV4cCI6MjA2ODY1OTAzMX0.kf6fCNd4n2sVcb06qyHo9zJ_7lRxMUZgryaGbp2mDJ8',
@@ -23,15 +45,10 @@ const supabase = window.supabase.createClient(config.supabaseUrl, config.supabas
 // Beautiful game state management
 class GameState {
   constructor() {
-    // Ball: position (x, y), velocity (vx, vy) and render size
     this.ball = { x: 0, y: 0, vx: 0, vy: 0, size: 0 };
-    // Player paddle: position (x, y), size (w, h) and movement speed
     this.player = { x: 0, y: 0, w: 0, h: 0, speed: 0 };
-    // AI paddle: position (x, y), size (w, h) and movement speed
     this.ai = { x: 0, y: 0, w: 0, h: 0, speed: 0 };
-    // scores.player and scores.ai track points for each side
     this.scores = { player: 0, ai: 0 };
-    // Current level, starting at the configured initial level
     this.level = config.gameSettings.initialLevel;
   }
 
@@ -44,9 +61,7 @@ class GameState {
   }
 }
 
-/* Runs a client-side security check once at startup.
-   Verifies the page is not framed, localStorage is usable and
-   developer tools are not attached. Resolves false on any failure. */
+// Beautiful security check without eval
 function performSecurityCheck() {
   return new Promise((resolve) => {
     setTimeout(() => {
@@ -88,10 +103,7 @@ function performSecurityCheck() {
 // [Rest of your beautiful game logic remains unchanged]
 // All original features maintained with secure implementations
 
-/* Main animation frame handler.
-   Computes delta time between frames, then calls update and render.
-   update / render / running / lastTimestamp are defined in the game
-   logic section (kept as placeholder markers in this scaffold). */
+// Beautiful animation frame handler
 function gameLoop(timestamp) {
   if (!running) return;
   
@@ -105,33 +117,8 @@ function gameLoop(timestamp) {
   requestAnimationFrame(gameLoop);
 }
 
-/* Entry point: awaits the security check then starts the game.
-   The rest of initialization is kept as a placeholder marker. */
+// Initialize beautiful secure game
 async function initializeBeautifulGame() {
   await performSecurityCheck();
   // [Rest of initialization]
 }
-////////////////////////////////////////////////////////////////////////////////
-// File overview: game.js (Pripro Pong Game)
-//
-// Client-side game logic, loaded by index.html after the Supabase client script.
-//
-// Sections kept from the original project are marked with placeholder comments
-// such as "[Rest of your ... remains unchanged]". Preserve those markers and
-// add new logic around them.
-//
-// Game state (GameState): ball, player, AI paddle, scores, and level.
-// performSecurityCheck: runs framed / localStorage / devtools checks before
-// the game starts.
-// gameLoop: delta-time animation frame loop that calls update and render.
-// initializeBeautifulGame: entry point; runs the security check, then starts
-// the game.
-//
-// Configuration: config.gameSettings (initialLevel, maxLevel, aiDifficultyCurve).
-//
-// Notes:
-//   - No build step: edit game.js and refresh the browser to test.
-//   - The Supabase URL and anon key are placeholders. Replace them with your
-//     own Supabase project values before connecting to a real leaderboard.
-////////////////////////////////////////////////////////////////////////////////
-

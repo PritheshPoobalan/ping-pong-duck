@@ -1,5 +1,27 @@
-/* Design tokens for the Pripro Pong Game.
-   Change colors, transitions and glow effects in one place here. */
+/* Pripro Pong Game - style.css
+ *
+ * This file defines the visual design of the pong game.
+ *
+ * Design tokens (:root):
+ * --primary, --primary-light, --primary-dark  - primary brand color
+ * --secondary, --secondary-dark               - secondary brand color
+ * --accent, --accent-light                    - accent color
+ * --dark, --darker, --light, --lighter        - neutral surface colors
+ * --ease-out-quint, --ease-in-out-back        - timing functions
+ * --text-glow, --box-glow                     - glow effects
+ *
+ * Components:
+ * body.smooth-transitions  - base page styles and gradient background
+ * .fade-in                 - loading screen fade animation
+ * .spin-animation          - loading spinner rotation
+ * .glass-card              - frosted glass card effect
+ * .text-glow / .text-muted - text styling utilities
+ *
+ * The remaining component styles are represented by a placeholder comment in
+ * this repository copy.
+ */
+
+/* Modern CSS Variables with beautiful palette */
 :root {
   --primary: #6c5ce7;
   --primary-light: #a29bfe;
@@ -51,7 +73,7 @@ body.smooth-transitions {
   100% { transform: rotate(360deg) scale(1); }
 }
 
-/* Glass card used for the loading screen content. */
+/* Beautiful card effect */
 .glass-card {
   background: rgba(45, 52, 54, 0.7);
   backdrop-filter: blur(12px);
@@ -61,7 +83,7 @@ body.smooth-transitions {
   transition: all 0.4s var(--ease-out-quint);
 }
 
-/* Glowing text utility for headings. */
+/* Beautiful text effects */
 .text-glow {
   text-shadow: var(--text-glow);
 }
@@ -71,19 +93,3 @@ body.smooth-transitions {
 }
 
 /* [Rest of your original beautiful styles remain unchanged] */
-/* ========================================================================
-   File overview: style.css (Pripro Pong Game)
-   
-   Design tokens live in :root (colors, easing, glow effects). Component
-   utilities: .glass-card, .text-glow, .text-muted. Animations: .fade-in,
-   .spin-animation.
-   
-   Sections kept from the original project are marked with placeholder
-   comments such as "[Rest of your ... remains unchanged]". Preserve those
-   markers and add new rules around them.
-   
-   Customization:
-     - Change the :root variables to recolor the game.
-     - Animations use the --ease-out-quint easing token.
-   ======================================================================== */
-

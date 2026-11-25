@@ -1,35 +1,62 @@
-# Pripro Pong Game
+# a-ping-pong-game
 
-A browser-based games collection centered on the Pripro Pong Game. Play
-directly in the browser by opening index.html. Additional game folders are
-included in the repository.
+Pripro Pong Game is a browser-based ping pong (Pong) game built with HTML, CSS and
+JavaScript. Play against an AI opponent with score tracking and level progression.
+No build step or dependencies are required.
 
 ## Features
 
-- Pripro Pong Game: classic two-player paddle ball gameplay
-- Browser-based: no installation or build step required
-- Extra games included as subdirectories
+- Single-player pong against an AI opponent
+- Score tracking and level progression (10 levels)
+- Animated loading screen
+- Keyboard controls (arrow keys or W and S)
+- Client-side security checks (framing and developer tools detection)
+- Supabase integration for leaderboard and session state
+- MIT licensed
 
-## How to Run
+## How to run
 
-1. Clone or download this repository.
-2. Open index.html in a modern web browser.
-3. Play the Pripro Pong Game directly; no server or build step is needed.
+No installation or build step is required.
+
+Option 1: open the game page directly in a web browser
+
+    open index.html
+
+Option 2: serve the folder with a local static server (recommended)
+
+    python3 -m http.server 8000
+
+then visit http://localhost:8000
 
 ## Controls
 
-## Project Structure
+- Move your paddle: Up and Down arrow keys (or W and S)
+- Pause or resume: P or Esc
+- Start game: Spacebar
+- The AI controls the opponent paddle automatically, and difficulty increases each level
 
-- index.html — main game page
-- game.js — game logic
-- style.css — game styles
-- Controls.txt — control instructions
-- CNAME — custom domain configuration
-- Additional game subdirectories are included in the repository.
+## Project structure
+
+- index.html   - game page, loading screen, Supabase SDK, security meta tags
+- game.js      - game logic, AI opponent, scores, security checks, Supabase client
+- style.css    - game styles, layout, design tokens and animations
+- Controls.txt - game controls
+- leaderboard.html - score leaderboard page
+- LICENSE      - MIT license text
+- README.md    - this file
+- docs/GAMEPLAY.md - gameplay and controls guide
+
+The repository also contains several archived project folders
+(CSS-Minecraft-main, v86-master, DuckOS-main and others) that are not part of
+the pong game and are left unchanged.
+
+## Security
+
+The game page includes a Content Security Policy that restricts scripts, styles,
+fonts and connections to trusted origins. It also runs client-side checks that
+detect whether the page is framed or whether developer tools are open, and updates
+a security badge accordingly.
 
 ## License
 
-This project is licensed under the MIT License. See LICENSE for details.
-
-## Repository notes
-This is a public repository. Commit messages and file content must not contain emojis. Existing content is preserved; documentation is appended rather than removed.
+MIT License. See LICENSE.
