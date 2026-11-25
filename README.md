@@ -30,3 +30,6 @@ included in the repository.
 ## License
 
 This project is licensed under the MIT License. See LICENSE for details.
+
+## Repository notes
+This is a public repository. Commit messages and file content must not contain emojis. Existing content is preserved; documentation is appended rather than removed.
