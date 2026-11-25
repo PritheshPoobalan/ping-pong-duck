@@ -1,21 +1,22 @@
 {
-  "name": "pripro-pong-game",
+  "name": "a-ping-pong-game",
   "version": "1.0.0",
-  "description": "A browser-based pong game built with HTML, CSS and JavaScript",
+  "description": "Pripro Pong Game - a ping pong game built with HTML, CSS, and JavaScript",
   "main": "game.js",
   "scripts": {
-    "start": "python3 -m http.server 8000"
+    "start": "echo \"Open index.html in a web browser to play the game\""
   },
   "repository": {
     "type": "git",
     "url": "https://github.com/PritheshPoobalan/a-ping-pong-game.git"
   },
-  "homepage": "https://github.com/PritheshPoobalan/a-ping-pong-game",
   "keywords": [
     "pong",
     "game",
     "html",
+    "css",
     "javascript"
   ],
+  "author": "pripro <pripro@users.noreply.github.com>",
   "license": "MIT"
 }
