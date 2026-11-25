@@ -8,17 +8,27 @@ No build step or dependencies are required.
 
 - Single-player pong against an AI opponent
 - Score tracking and level progression (10 levels)
-- Animated loading screen
+- Browser-based: no installation or build step required
 - Keyboard controls (arrow keys or W and S)
+- Extra games included as subdirectories
 - Client-side security checks (framing and developer tools detection)
 - Supabase integration for leaderboard and session state
 - MIT licensed
+
+## Controls
+
+- Move your paddle: Up and Down arrow keys (or W and S)
+- Pause or resume: P or Esc
+- Start game: Spacebar
+- The AI controls the opponent paddle automatically, and difficulty increases each level
 
 ## How to run
 
 No installation or build step is required.
 
 Option 1: open the game page directly in a web browser
+# macOS: open index.html
+# Linux: xdg-open index.html (or double-click index.html)
 
     open index.html
 
@@ -28,12 +38,7 @@ Option 2: serve the folder with a local static server (recommended)
 
 then visit http://localhost:8000
 
-## Controls
-
-- Move your paddle: Up and Down arrow keys (or W and S)
-- Pause or resume: P or Esc
-- Start game: Spacebar
-- The AI controls the opponent paddle automatically, and difficulty increases each level
+## Project structure
 
 ## Project structure
 
@@ -41,6 +46,7 @@ then visit http://localhost:8000
 - game.js      - game logic, AI opponent, scores, security checks, Supabase client
 - style.css    - game styles, layout, design tokens and animations
 - Controls.txt - game controls
+- CNAME - custom domain configuration (priprostudios.js.org)
 - leaderboard.html - score leaderboard page
 - LICENSE      - MIT license text
 - README.md    - this file
