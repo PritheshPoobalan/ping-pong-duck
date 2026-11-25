@@ -1,37 +1,32 @@
-Pripro Pong Game
-================
+# Pripro Pong Game
 
-A browser-based pong game built with HTML, CSS and JavaScript. Play against an AI opponent across multiple levels with score tracking.
+A browser-based games collection centered on the Pripro Pong Game. Play
+directly in the browser by opening index.html. Additional game folders are
+included in the repository.
 
-Features
---------
-- Player versus AI pong gameplay
-- Multiple levels with increasing AI difficulty
-- Score tracking for player and AI
-- Responsive layout
-- Content Security Policy headers
-- Supabase integration for leaderboard data
+## Features
 
-How to run
-----------
-No installation or build step is required. Open index.html in a modern web browser.
+- Pripro Pong Game: classic two-player paddle ball gameplay
+- Browser-based: no installation or build step required
+- Extra games included as subdirectories
 
-To run a local server (optional):
-    python3 -m http.server 8000
-    # then open http://localhost:8000
+## How to Run
 
-Project structure
------------------
-- index.html   - main page
-- game.js      - game logic
-- style.css    - styles
-- Controls.txt - game controls
-- CNAME        - GitHub Pages custom domain (priprostudios.js.org)
+1. Clone or download this repository.
+2. Open index.html in a modern web browser.
+3. Play the Pripro Pong Game directly; no server or build step is needed.
 
-Deployment
-----------
-This site is published on GitHub Pages with the custom domain priprostudios.js.org.
+## Controls
 
-License
--------
-MIT
+## Project Structure
+
+- index.html — main game page
+- game.js — game logic
+- style.css — game styles
+- Controls.txt — control instructions
+- CNAME — custom domain configuration
+- Additional game subdirectories are included in the repository.
+
+## License
+
+This project is licensed under the MIT License. See LICENSE for details.
