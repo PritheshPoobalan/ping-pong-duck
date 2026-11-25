@@ -93,3 +93,19 @@ body.smooth-transitions {
 }
 
 /* [Rest of your original beautiful styles remain unchanged] */
+/* ========================================================================
+   File overview: style.css (Pripro Pong Game)
+   
+   Design tokens live in :root (colors, easing, glow effects). Component
+   utilities: .glass-card, .text-glow, .text-muted. Animations: .fade-in,
+   .spin-animation.
+   
+   Sections kept from the original project are marked with placeholder
+   comments such as "[Rest of your ... remains unchanged]". Preserve those
+   markers and add new rules around them.
+   
+   Customization:
+     - Change the :root variables to recolor the game.
+     - Animations use the --ease-out-quint easing token.
+   ======================================================================== */
+

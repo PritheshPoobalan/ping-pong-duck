@@ -122,3 +122,27 @@ async function initializeBeautifulGame() {
   await performSecurityCheck();
   // [Rest of initialization]
 }
+////////////////////////////////////////////////////////////////////////////////
+// File overview: game.js (Pripro Pong Game)
+//
+// Client-side game logic, loaded by index.html after the Supabase client script.
+//
+// Sections kept from the original project are marked with placeholder comments
+// such as "[Rest of your ... remains unchanged]". Preserve those markers and
+// add new logic around them.
+//
+// Game state (GameState): ball, player, AI paddle, scores, and level.
+// performSecurityCheck: runs framed / localStorage / devtools checks before
+// the game starts.
+// gameLoop: delta-time animation frame loop that calls update and render.
+// initializeBeautifulGame: entry point; runs the security check, then starts
+// the game.
+//
+// Configuration: config.gameSettings (initialLevel, maxLevel, aiDifficultyCurve).
+//
+// Notes:
+//   - No build step: edit game.js and refresh the browser to test.
+//   - The Supabase URL and anon key are placeholders. Replace them with your
+//     own Supabase project values before connecting to a real leaderboard.
+////////////////////////////////////////////////////////////////////////////////
+

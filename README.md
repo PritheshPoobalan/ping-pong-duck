@@ -65,3 +65,6 @@ a security badge accordingly.
 ## License
 
 MIT License. See LICENSE.
+
+## Repository notes
+This is a public repository. Commit messages and file content must not contain emojis. Existing content is preserved; documentation is appended rather than removed.
