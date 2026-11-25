@@ -1,4 +1,5 @@
-/* Modern CSS Variables with beautiful palette */
+/* Design tokens for the Pripro Pong Game.
+   Change colors, transitions and glow effects in one place here. */
 :root {
   --primary: #6c5ce7;
   --primary-light: #a29bfe;
@@ -50,7 +51,7 @@ body.smooth-transitions {
   100% { transform: rotate(360deg) scale(1); }
 }
 
-/* Beautiful card effect */
+/* Glass card used for the loading screen content. */
 .glass-card {
   background: rgba(45, 52, 54, 0.7);
   backdrop-filter: blur(12px);
@@ -60,7 +61,7 @@ body.smooth-transitions {
   transition: all 0.4s var(--ease-out-quint);
 }
 
-/* Beautiful text effects */
+/* Glowing text utility for headings. */
 .text-glow {
   text-shadow: var(--text-glow);
 }

@@ -14,8 +14,8 @@
                 object-src 'none';
                 worker-src 'none'">
   <title>Pripro Pong Game</title>
-  
-  <!-- Preloaded Font Awesome with beautiful fallback -->
+
+  <!-- Font Awesome icons (preloaded, with a fallback when loading fails) -->
   <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"></noscript>
   
@@ -44,7 +44,8 @@
 </head>
 <body class="smooth-transitions">
   <!-- [Rest of your beautiful HTML remains exactly the same] -->
-  <!-- Loading Screen with elegant animation -->
+
+  <!-- Loading screen: spinner, loader text, details line and security badge -->
   <div id="loadingScreen" class="fade-in">
     <div class="loader-content glass-card">
       <div class="loader-circle spin-animation"></div>
@@ -60,10 +61,11 @@
 
   <!-- [All other beautiful components remain unchanged] -->
 
+  <!-- Supabase client from CDN, then the local game script -->
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script src="game.js"></script>
   
-  <!-- Beautiful icon detection -->
+  <!-- Detects Font Awesome loading and shows text fallbacks when it is unavailable -->
   <script>
     setTimeout(() => {
       if (!window.FontAwesome?.config || !document.querySelector('.fa-gamepad')?.style.fontFamily.includes('Font Awesome')) {

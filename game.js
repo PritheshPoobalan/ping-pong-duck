@@ -1,4 +1,6 @@
-// Beautiful secure configuration
+/* Runtime configuration for the Pripro Pong Game.
+   supabaseUrl / supabaseKey: public Supabase project credentials.
+   gameSettings: starting level, maximum level and AI difficulty curve. */
 const config = {
   supabaseUrl: 'https://xvdeijzqjumkvchxabwc.supabase.co',
   supabaseKey: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inh2ZGVpanpxanVta3ZjaHhhYndjIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTMwODMwMzEsImV4cCI6MjA2ODY1OTAzMX0.kf6fCNd4n2sVcb06qyHo9zJ_7lRxMUZgryaGbp2mDJ8',
@@ -21,10 +23,15 @@ const supabase = window.supabase.createClient(config.supabaseUrl, config.supabas
 // Beautiful game state management
 class GameState {
   constructor() {
+    // Ball: position (x, y), velocity (vx, vy) and render size
     this.ball = { x: 0, y: 0, vx: 0, vy: 0, size: 0 };
+    // Player paddle: position (x, y), size (w, h) and movement speed
     this.player = { x: 0, y: 0, w: 0, h: 0, speed: 0 };
+    // AI paddle: position (x, y), size (w, h) and movement speed
     this.ai = { x: 0, y: 0, w: 0, h: 0, speed: 0 };
+    // scores.player and scores.ai track points for each side
     this.scores = { player: 0, ai: 0 };
+    // Current level, starting at the configured initial level
     this.level = config.gameSettings.initialLevel;
   }
 
@@ -37,7 +44,9 @@ class GameState {
   }
 }
 
-// Beautiful security check without eval
+/* Runs a client-side security check once at startup.
+   Verifies the page is not framed, localStorage is usable and
+   developer tools are not attached. Resolves false on any failure. */
 function performSecurityCheck() {
   return new Promise((resolve) => {
     setTimeout(() => {
@@ -79,7 +88,10 @@ function performSecurityCheck() {
 // [Rest of your beautiful game logic remains unchanged]
 // All original features maintained with secure implementations
 
-// Beautiful animation frame handler
+/* Main animation frame handler.
+   Computes delta time between frames, then calls update and render.
+   update / render / running / lastTimestamp are defined in the game
+   logic section (kept as placeholder markers in this scaffold). */
 function gameLoop(timestamp) {
   if (!running) return;
   
@@ -93,7 +105,8 @@ function gameLoop(timestamp) {
   requestAnimationFrame(gameLoop);
 }
 
-// Initialize beautiful secure game
+/* Entry point: awaits the security check then starts the game.
+   The rest of initialization is kept as a placeholder marker. */
 async function initializeBeautifulGame() {
   await performSecurityCheck();
   // [Rest of initialization]
