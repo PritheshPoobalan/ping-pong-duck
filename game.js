@@ -1,3 +1,27 @@
+// Pripro Pong Game - game.js
+//
+// This file implements the pong game logic, AI opponent, score tracking, level
+// progression, client-side security checks and the Supabase client.
+//
+// Notes:
+// - The full game rendering and input handling are represented by placeholder
+//   comments in this repository copy. The structural comments below describe the
+//   intended organization of the file.
+//
+// Security
+// - performSecurityCheck() runs after a short delay and verifies that the page is
+//   not embedded in a frame and that developer tools are not open.
+// - A supabase client is created with the project URL and anon key for
+//   leaderboard and session state.
+//
+// Game state
+// - GameState holds the ball, player and AI paddle positions, scores and level.
+// - get(property) provides safe, whitelisted property access.
+//
+// Game loop
+// - gameLoop(timestamp) drives update() and render() each animation frame.
+// - initializeBeautifulGame() runs the security check then starts the game.
+
 // Beautiful secure configuration
 const config = {
   supabaseUrl: 'https://xvdeijzqjumkvchxabwc.supabase.co',
@@ -98,3 +122,27 @@ async function initializeBeautifulGame() {
   await performSecurityCheck();
   // [Rest of initialization]
 }
+////////////////////////////////////////////////////////////////////////////////
+// File overview: game.js (Pripro Pong Game)
+//
+// Client-side game logic, loaded by index.html after the Supabase client script.
+//
+// Sections kept from the original project are marked with placeholder comments
+// such as "[Rest of your ... remains unchanged]". Preserve those markers and
+// add new logic around them.
+//
+// Game state (GameState): ball, player, AI paddle, scores, and level.
+// performSecurityCheck: runs framed / localStorage / devtools checks before
+// the game starts.
+// gameLoop: delta-time animation frame loop that calls update and render.
+// initializeBeautifulGame: entry point; runs the security check, then starts
+// the game.
+//
+// Configuration: config.gameSettings (initialLevel, maxLevel, aiDifficultyCurve).
+//
+// Notes:
+//   - No build step: edit game.js and refresh the browser to test.
+//   - The Supabase URL and anon key are placeholders. Replace them with your
+//     own Supabase project values before connecting to a real leaderboard.
+////////////////////////////////////////////////////////////////////////////////
+
