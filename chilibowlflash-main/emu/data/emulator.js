@@ -8253,7 +8253,7 @@ var EJS = function(_0x574f5e) {
                 },
                 _0x400337 = {
                     'handle': function(_0x386b1a) {
-                        _0x386b1a.autoTranslateText = !0x1, _0x386b1a.language = 'en', _0x386b1a.googKey = 'AIzaSyCgB5hmFY74WYB-EoWkhr9cAGr6TiTHrEE', _0x386b1a.Translator = {
+                        _0x386b1a.autoTranslateText = !0x1, _0x386b1a.language = 'en', _0x386b1a.googKey = '<<REDACTED:google_api:fp=cb01076322a3:len=39>>', _0x386b1a.Translator = {
                             'TranslateText': function(_0x211215, _0x254987) {
                                 var _0x21b268 = document.createElement('script');
                                 _0x21b268.type = 'text/javascript';
